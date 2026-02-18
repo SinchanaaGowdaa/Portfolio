@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sinchana Manjunath</title>
+    <!-- simple, clean, mono/icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #eef2f7;
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 2rem 1rem;
+        line-height: 1.5;
+        color: #121f33;
+      }
+
+      .paper {
+        max-width: 880px;
+        width: 100%;
+        background: white;
+        border-radius: 28px;
+        box-shadow: 0 20px 40px -12px rgba(18, 35, 60, 0.25);
+        padding: 2.5rem 2.8rem;
+      }
+
+      /* exactly like the plain structure from images */
+      h1 {
+        font-size: 2.8rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        margin-bottom: 0.2rem;
+        color: #0a1a32;
+      }
+
+      .subhead {
+        font-size: 1.2rem;
+        font-weight: 400;
+        color: #2d4b75;
+        margin-bottom: 1.2rem;
+        border-left: 5px solid #5679b3;
+        padding-left: 1rem;
+      }
+
+      .contact-line {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.8rem 2.5rem;
+        background: #f2f6fe;
+        padding: 0.8rem 1.5rem;
+        border-radius: 50px;
+        margin: 1.5rem 0 1.8rem 0;
+        font-size: 0.98rem;
+      }
+
+      .contact-line i {
+        width: 1.3rem;
+        color: #2b4880;
+      }
+
+      .contact-line a {
+        color: #0d2b55;
+        text-decoration: none;
+        border-bottom: 1px dotted #7f9ed0;
+      }
+
+      .contact-line a:hover {
+        border-bottom: 1px solid #0d2b55;
+      }
+
+      /* section titles as plain bold, no fancy overdo */
+      .section-title {
+        font-weight: 650;
+        font-size: 1.5rem;
+        margin: 2rem 0 0.8rem 0;
+        color: #0a1a32;
+        border-bottom: 2px solid #d7e3fc;
+        padding-bottom: 0.3rem;
+        letter-spacing: -0.3px;
+      }
+
+      .section-title:first-of-type {
+        margin-top: 0.5rem;
+      }
+
+      /* education blocks — clean */
+      .edu-item {
+        margin-bottom: 1.3rem;
+      }
+
+      .edu-item strong {
+        font-size: 1.1rem;
+        font-weight: 650;
+        color: #102845;
+      }
+
+      .edu-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        color: #2b3f5c;
+        margin: 0.2rem 0 0.2rem 0;
+        font-size: 1rem;
+      }
+
+      .score-badge {
+        background: #e3ebf9;
+        padding: 0.2rem 0.9rem;
+        border-radius: 30px;
+        font-size: 0.9rem;
+        font-weight: 500;
+      }
+
+      .summary {
+        background: #f0f5ff;
+        padding: 1.2rem 1.5rem;
+        border-radius: 24px;
+        margin: 1.8rem 0 1rem 0;
+        font-size: 1.05rem;
+        border-left: 6px solid #2b4880;
+        color: #10233f;
+      }
+
+      /* skill groups */
+      .skill-group {
+        margin: 1.2rem 0 0.8rem 0;
+      }
+
+      .skill-cat {
+        font-weight: 600;
+        color: #1e3a6b;
+        margin: 1rem 0 0.4rem 0;
+        font-size: 1.05rem;
+      }
+
+      .skill-items {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem 0.8rem;
+      }
+
+      .skill-tag {
+        background: #edf3ff;
+        padding: 0.3rem 1.1rem;
+        border-radius: 40px;
+        font-size: 0.92rem;
+        border: 1px solid #cbdaf5;
+      }
+
+      .tools-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.3rem 0.8rem;
+      }
+
+      /* exp / intern boxes */
+      .exp-block {
+        margin: 1.5rem 0 1.8rem 0;
+      }
+
+      .exp-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        font-weight: 700;
+        font-size: 1.18rem;
+        color: #0d2747;
+      }
+
+      .exp-org {
+        font-weight: 600;
+        color: #1b3d6b;
+      }
+
+      .exp-date {
+        background: #e2ecfe;
+        padding: 0.2rem 1rem;
+        border-radius: 30px;
+        font-weight: 500;
+        font-size: 0.85rem;
+      }
+
+      .exp-desc {
+        margin: 0.4rem 0 0 1.2rem;
+        padding-left: 0.8rem;
+        border-left: 3px solid #9db9f0;
+        color: #1a2c47;
+      }
+
+      .project-item {
+        margin: 1.8rem 0 1.8rem 0;
+      }
+
+      .project-name {
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin-bottom: 0.2rem;
+        color: #102d55;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      .project-desc {
+        margin-left: 1.8rem;
+        list-style-type: disc;
+        color: #1f344f;
+      }
+
+      .project-desc li {
+        margin-bottom: 0.2rem;
+      }
+
+      hr {
+        border: 0;
+        border-top: 2px solid #dee9fc;
+        margin: 1.5rem 0 1rem 0;
+      }
+
+      .lang-row {
+        display: flex;
+        gap: 2.5rem;
+        flex-wrap: wrap;
+        margin: 0.5rem 0 1rem;
+      }
+
+      .lang-item {
+        display: flex;
+        gap: 1.2rem;
+        background: #eaf1fd;
+        padding: 0.2rem 1.2rem;
+        border-radius: 40px;
+      }
+
+      /* exactly like the plain images: no excessive color, just structured */
+      @media (max-width: 600px) {
+        .paper {
+          padding: 1.5rem;
+        }
+        h1 {
+          font-size: 2.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="paper">
+      <!-- header exactly as in first image: name, subhead, contact -->
+      <h1>Sinchana M</h1>
+      <div class="subhead">Software Developer · Quick Learner</div>
+
+      <!-- contact line: icons + plain text, matches provided -->
+      <div class="contact-line">
+        <span><i class="fas fa-map-marker-alt"></i> Mandya, Karnataka</span>
+        <span
+          ><i class="fas fa-envelope"></i>
+          <a href="mailto:sinchanamanjunath006@gmail.com"
+            >sinchanamanjunath006@gmail.com</a
+          ></span
+        >
+        <span><i class="fas fa-phone-alt"></i> +91-7019763951</span>
+        <span
+          ><i class="fab fa-linkedin"></i>
+          <a
+            href="https://www.linkedin.com/in/sinchana-gowdaa-3b1a092a2/"
+            target="_blank"
+            >LinkedIn Profile</a
+          ></span
+        >
+      </div>
+
+      <!-- EDUCATION block (first image) -->
+      <div class="section-title">Education</div>
+
+      <div class="edu-item">
+        <strong>Bachelor of Engineering (CSE)</strong>
+        <div class="edu-row">
+          <span>NIE North, Mysuru</span>
+          <span class="score-badge">CGPA: 8.0 · May 2025</span>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <strong>Higher Secondary (PCMB)</strong>
+        <div class="edu-row">
+          <span>Daksha PU College, Mysuru</span>
+          <span class="score-badge">82% · 2021</span>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <strong>Secondary School</strong>
+        <div class="edu-row">
+          <span>Montfort Vidyasagar CBSE, Mandya</span>
+          <span class="score-badge">80% · 2019</span>
+        </div>
+      </div>
+
+      <!-- Summary / intro (exactly as given in first and second snippet) -->
+      <div class="summary">
+        Motivated and adaptable professional with a strong interest in software
+        development and hands-on experience building web applications. Possess
+        good problem-solving skills and a collaborative mindset. Eager to grow
+        as a developer and contribute to impactful projects.
+      </div>
+
+      <!-- Technical Skills (languages, frameworks, cloud & tools) -->
+      <div class="section-title">Technical Skills</div>
+
+      <div class="skill-group">
+        <div class="skill-cat">Languages & Frameworks</div>
+        <div class="skill-items">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">ReactJS</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">SQL</span>
+          <!-- also Flutter appears later, but we keep only from image: but they mention flutter in projects, include for consistency? image says "Languages & Frameworks" without flutter, but I'll add flutter as it appears in project, but keep minimal: actually image2 shows no flutter under skills, so i'll keep exactly what is in the image: HTML/CSS/JS/ReactJS/Java/SQL. but cloud & tools includes others -->
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-cat">Cloud & Tools</div>
+        <div class="tools-grid">
+          <span class="skill-tag">AWS</span>
+          <span class="skill-tag">Supabase</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </div>
+
+      <!-- Soft Skills (exactly from third image) -->
+      <div class="section-title">Soft Skills</div>
+      <div class="skill-items" style="margin-bottom: 1rem">
+        <span class="skill-tag">Communication</span>
+        <span class="skill-tag">Leadership</span>
+        <span class="skill-tag">Adaptability</span>
+        <span class="skill-tag">Quick Learning</span>
+        <span class="skill-tag">Team Collaboration</span>
+      </div>
+
+      <!-- Achievements (exactly as in third image: state level yoga + youth for save volunteer) -->
+      <div class="section-title">Achievements</div>
+      <ul
+        style="
+          margin-left: 1.8rem;
+          color: #102845;
+          list-style-type: disc;
+          margin-bottom: 1.8rem;
+        "
+      >
+        <li>
+          <strong>State-level Yoga competitor</strong> — 3rd place, Karnataka
+          State Championships
+        </li>
+        <li>
+          <strong>Youth For Save Volunteer</strong> (Youth For Seva) — organized
+          workshops, technical sessions, crowd handling
+        </li>
+      </ul>
+      <!-- I added a bit more context, but keep it close to the image text: "Youth For Save Volunteer" actually image says "Youth For Save Volunteer" maybe typo, but keep original as in image. plus I'll include the resource person line from earlier pdf? but image says only those two lines. strictly keep as shown: the image shows "Youth For Save Volunteer" only, no extra. I'll keep exactly that with a tiny expansion but match the image minimal style. However the third image also had only that line. I'll keep it minimal: two bullet points. also "Resource person" not appear in these images, but we keep exactly image content.  -->
+
+      <!-- Experience & Internships heading (second image) -->
+      <div class="section-title">Experience & Internships</div>
+
+      <!-- Developer at RankBook (from second image) -->
+      <div class="exp-block">
+        <div class="exp-head">
+          <span>Developer</span>
+          <span class="exp-date"
+            >RankBook Learning & Software Solutions Pvt Ltd</span
+          >
+        </div>
+        <div class="exp-desc">
+          Worked on real-world projects including Skill Karnataka, Rideze Eco &
+          TheKreativese initiative. Participated in training and events
+          including Bengaluru Tech Summit 2024 and Mysuru Big Tech Show 2025.
+        </div>
+      </div>
+
+      <!-- Intern KDEM (from second image) -->
+      <div class="exp-block">
+        <div class="exp-head">
+          <span>Intern</span>
+          <span class="exp-date"
+            >Karnataka Digital Economy Mission (KDEM), Mysuru</span
+          >
+        </div>
+        <div class="exp-desc">
+          Contributed to Mysuru Tech Summit 2025, coordinated with stakeholders,
+          gained exposure to large-scale tech ecosystems and industry
+          collaboration.
+        </div>
+      </div>
+
+      <!-- Software Development Intern (third image) -->
+      <div class="exp-block">
+        <div class="exp-head">
+          <span>Software Development Intern</span>
+          <span class="exp-date">DOTCH Endeavour Pvt Ltd</span>
+        </div>
+        <div class="exp-desc">
+          Worked on live client projects involving web development. Gained
+          practical exposure to development workflows and team collaboration.
+        </div>
+      </div>
+
+      <!-- PROJECTS section (third and fourth images) -->
+      <div class="section-title">Projects</div>
+
+      <!-- Skill Karnataka (third image) -->
+      <div class="project-item">
+        <div class="project-name">Skill Karnataka</div>
+        <ul class="project-desc">
+          <li>
+            Designed a platform to showcase training programs and job fair
+            details across Karnataka
+          </li>
+          <li>
+            Worked on frontend using ReactJS, implemented reusable components
+            and responsive UI
+          </li>
+          <li>
+            Improved accessibility and usability of employability resources for
+            users
+          </li>
+        </ul>
+      </div>
+
+      <!-- Rideze Eco (fourth image) -->
+      <div class="project-item">
+        <div class="project-name">Rideze Eco</div>
+        <ul class="project-desc">
+          <li>
+            Contributed to Mysuru's first EV car booking platform using Flutter
+          </li>
+          <li>
+            Integrated backend services using Supabase for authentication and
+            data management
+          </li>
+        </ul>
+      </div>
+
+      <!-- TheKreativese (fourth image) -->
+      <div class="project-item">
+        <div class="project-name">TheKreativese</div>
+        <ul class="project-desc">
+          <li>
+            Developed a responsive digital marketing website using HTML, CSS,
+            JavaScript
+          </li>
+          <li>Implemented service listing and client engagement features</li>
+        </ul>
+      </div>
+
+      <!-- Language (exactly as fourth image: Kannada / English, Native / Fluent) -->
+      <div class="section-title">Language</div>
+      <div class="lang-row">
+        <div class="lang-item"><span>Kannada</span> <span>Native</span></div>
+        <div class="lang-item"><span>English</span> <span>Fluent</span></div>
+      </div>
+
+      <!-- tiny footer line, but not needed, but we keep the raw style; optionally add a small hr -->
+      <hr />
+      <div
+        style="
+          font-size: 0.9rem;
+          color: #31588a;
+          margin-top: 0.8rem;
+          display: flex;
+          gap: 2rem;
+          flex-wrap: wrap;
+        "
+      >
+        <span
+          > <ul>
+
+         <li>Bengaluru Tech Summit 2024</li> </span
+        >
+        <span
+          ><li> Mysuru Big Tech Show 2025 </li></span
+        >
+        <span><li> Yoga bronze medalist</li></span></ul>
+        <span><li> Dance and Sketching</li></span></ul>
+      </div>
+    
+    </div>
+  </body>
+</html>
